@@ -22,14 +22,14 @@ header {
 }
 
 
-.rome{
+.rome {
     display: flex;
     max-width: 1200px;
     margin: auto;
-    padding: 20px;
+    padding: 20px 40px;
     align-items: center;
     justify-content: space-between;
-    background-color:  #38bdf8;;
+    background: linear-gradient(to bottom, #450000 0%, #8B1A00 55%, #D65A00 100%);
 }
 .rome{
     list-style: none;
@@ -40,7 +40,9 @@ header {
     color: navy;
 }
 a{
-     color: #ffffff;
+    text-decoration: none;
+     color: #ffffff; 
+     
 }
 #home {
     min-height: 90vh;
@@ -292,13 +294,20 @@ form {
 }
 
 .input-group {
+    display: flex;
+    flex-direction: column;
     gap: 8px;
+    width: 100%;
+    max-width: 500px;
+    margin-top: 15px;
 }
 
 .input-group label {
     font-size: 16px;
     font-weight: bold;
     color: white;
+    align-items: center;
+    justify-content: center;
   
 }
 
@@ -363,6 +372,21 @@ form button:hover {
     transform: translateY(-3px);
 }
 
+.cloudy {
+    background-color: #f97316;
+    color: #0f172a;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cloudy:hover {
+    background-color: #38bdf8;
+    transform: translateY(-3px);
+}
 .footer {
     background-color: #0f172a;
     color: white;
@@ -386,6 +410,13 @@ form button:hover {
     justify-content: center;
     gap: 25px;
     margin: 20px 0;
+}
+footer img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50px;
+    display: block;
+    margin: 0 auto 15px;
 }
 
 .footer-links a {
@@ -437,4 +468,53 @@ form button:hover {
 .projects-container{
     display:flex;
     gap:20px;
+}
+@media (max-width: 768px) {
+
+    .rome {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content h2 {
+        font-size: 24px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skills-list,
+    .projects-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill,
+    .project-card {
+        width: 90%;
+    }
+
+    .input-group input,
+    .input-group textarea {
+        width: 90%;
+    }
+
+    .contact-content,
+    .about-content,
+    .skills-content,
+    .projects-content {
+        padding: 20px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 10px;
+    }
 }
