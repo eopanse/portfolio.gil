@@ -1,9 +1,12 @@
-const myRole = 'Munachi Sixtus';
-const myName = document.getElementById("username")
-myName.textContent += myRole === "" ? "Guest" : myRole;
-
+// const myRole = document.getElementById("username").textContent ="hello there"
 // const myButton =document.getElementById("clickme")
-// myButton.addEventListener('click', event =>{
-//     event.target.style.backgroundColor = "red"
-//     event.target.textContent = "you've contacted me!"
-// })
+//   myButton.addEventListener('click', event =>{
+//  document.body.style.backgroundColor = "red"
+//     // event.target.textContent = "you've contacted me!"
+//  })
+
+// function grant(name){
+//     console.log("hello")
+// }
+// grant("hello");
+ 

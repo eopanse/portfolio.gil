@@ -28,8 +28,13 @@ header {
     margin: auto;
     padding: 20px 40px;
     align-items: center;
-    justify-content: space-between;
-    background: linear-gradient(to bottom, #450000 0%, #8B1A00 55%, #D65A00 100%);
+    justify-content:space-between ;
+    background-color: white;
+    border-radius: 8px;
+    height: 100px;
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
 }
 .rome{
     list-style: none;
@@ -37,12 +42,17 @@ header {
 }
 .rome h1{
     font-size: 70px;
-    color: navy;
+    color: orange;
 }
 a{
     text-decoration: none;
-     color: #ffffff; 
+     color:black; 
      
+}
+.painter{
+    display: flex;
+    margin-left: 50px;
+    gap: 15px;
 }
 #home {
     min-height: 90vh;
@@ -84,15 +94,29 @@ a{
     gap: 15px;
 }
 
-.hero-buttons a {
+
+.sonic{
     padding: 12px 25px;
-  background-color: #38bdf8;  
+  background-color: #F97216;  
     color: #0f172a;
     text-decoration: none;
     font-weight: bold;
     border-radius: 6px;
     transition: 0.3s;
 }
+.clickme{
+    padding: 12px 25px;
+  background-color: #0f172a;  
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+    border: 1px solid white;
+}
+
+    
+
 
 .hero-buttons a:hover {
     transform: translateY(-3px);
@@ -107,7 +131,11 @@ a{
     justify-content: center;
     text-align: center;
 }
-
+.about-row {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
 .about-content {
     max-width: 750px;
 }
@@ -166,14 +194,14 @@ text-align: center;
     width: 300px;
     padding: 30px 25px;
     background-color: #172033;
-    border: 1px solid #f97316;
+    border: 1px solid white;
     border-radius: 12px;
     transition: 0.3s;
 }
 
 .skill h3 {
     font-size: 25px;
-    color: #f97316;
+    color: #e2e8f0;
     margin-bottom: 15px;
 }
 
@@ -222,14 +250,14 @@ text-align: center;
     width: 300px;
     padding: 30px 25px;
     background-color: #172033;
-    border: 1px solid #f97316;
+    border: 1px solid white;
     border-radius: 12px;
     transition: 0.3s;
 }
 
 .project-card h3 {
     font-size: 25px;
-    color: #f97316;
+    color: #e2e8f0;
     margin-bottom: 15px;
 }
 
