@@ -497,18 +497,41 @@ footer img {
     display:flex;
     gap:20px;
 }
-@media (max-width: 768px) {
+/* @media (max-width: 768px) {
+  .painter {
+    margin-left: 0;
+    gap: 10px;
+    font-size: 11px;
+}
+body {
+    overflow-x: hidden;
+}
+.rome h1 {
+    font-size: 45px;
+}
 
-    .rome {
-        flex-direction: column;
-        gap: 15px;
-        text-align: center;
+.rome {
+    width: calc(100% - 20px);
+    margin: 10px;
+    padding: 10px;
+}
+   @media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding: 0 15px;
     }
 
     .hero-content h1 {
-        font-size: 40px;
+        font-size: 32px;
+        line-height: 1.2;
     }
 
+}
     .hero-content h2 {
         font-size: 24px;
     }
@@ -516,6 +539,9 @@ footer img {
     .hero-buttons {
         flex-direction: column;
         align-items: center;
+    }
+    .stick{
+        width: auto;
     }
 
     .skills-list,
@@ -541,6 +567,146 @@ footer img {
         padding: 20px;
     }
 
+    .footer-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+} */
+/* =========================
+   RESPONSIVE FIX
+========================= */
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-x: hidden;
+        width: auto;
+        height: auto;
+    }
+
+    /* NAVBAR */
+    .rome {
+        width: calc(100% - 20px);
+        margin: 10px;
+        padding: 10px 15px;
+        height: auto;
+        min-height: 70px;
+        gap: 10px;
+    }
+
+    .rome h1 {
+        font-size: 45px;
+        flex-shrink: 0;
+    }
+
+    .painter {
+        margin-left: 0;
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .painter a {
+        font-size: 11px;
+    }
+
+    /* HERO */
+    #home {
+        min-height: 80vh;
+        padding: 30px 15px;
+    }
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(28px, 8vw, 40px);
+        line-height: 1.2;
+        word-wrap: break-word;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* ABOUT */
+    #netlify {
+        padding: 50px 15px;
+    }
+
+    .about-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .about-content h2,
+    .skills-content h2,
+    .projects-content h2,
+    .contact-content h2 {
+        font-size: 35px;
+    }
+
+    .about-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+    }
+
+    /* SKILLS */
+    #skills {
+        padding: 50px 15px;
+    }
+
+    .skills-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .skill {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* PROJECTS */
+    #projects {
+        padding: 50px 15px;
+    }
+
+    .projects-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* CONTACT */
+    #contact {
+        padding: 50px 15px;
+    }
+
+    .input-group {
+        width: 100%;
+    }
+
+    .input-group input,
+    .input-group textarea {
+        width: 100%;
+    }
+
+    /* FOOTER */
     .footer-links {
         flex-direction: column;
         gap: 10px;
