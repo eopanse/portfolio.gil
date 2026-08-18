@@ -24,7 +24,7 @@ header {
 
 .rome {
     display: flex;
-    max-width: 1200px;
+    max-width: 4000px;
     margin: auto;
     padding: 20px 40px;
     align-items: center;
@@ -591,6 +591,8 @@ body {
         height: auto;
         min-height: 70px;
         gap: 10px;
+        max-width: 5000px;
+       
     }
 
     .rome h1 {
@@ -710,4 +712,7 @@ body {
         flex-direction: column;
         gap: 10px;
     }
+}
+.nav{
+    width: auto;
 }
